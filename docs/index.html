@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plane Radar Installer</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+<style>
+  :root { --bg:#000; --fg:#3f3; --dim:#1a8f1a; --line:#0d4d0d; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 18px/1.5 "Courier New", ui-monospace, monospace; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 30px; letter-spacing: 2px; margin: 0 0 4px; }
+  .sub { color: var(--dim); margin: 0 0 28px; }
+  ol { padding-left: 24px; margin: 0 0 28px; }
+  li { margin: 0 0 12px; }
+  b { color: #8f8; }
+  .box { border: 2px solid var(--line); padding: 20px; margin: 0 0 28px; }
+  esp-web-install-button button[slot] { font: inherit; font-size: 20px; font-weight: bold; background: var(--fg); color: #000;
+    border: 0; padding: 14px 28px; cursor: pointer; letter-spacing: 1px; }
+  .warn { color: #fc3; }
+  small { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>PLANE RADAR</h1>
+  <p class="sub">Installer &middot; version 2</p>
+
+  <ol>
+    <li>Use <b>Chrome</b> or <b>Edge</b> on a computer (not a phone or iPad).</li>
+    <li>Plug the radar into the computer with its <b>USB cable</b>.</li>
+    <li>Click <b>INSTALL</b> below, pick the device in the list (it may be called <i>USB Serial</i> or <i>CH340</i>), then click <b>Connect</b> and <b>Install</b>.</li>
+    <li>Wait about 2 minutes until it says it's done. Then unplug it and put it back on its normal charger.</li>
+  </ol>
+
+  <div class="box">
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate">INSTALL</button>
+      <span slot="unsupported" class="warn">This browser can't install it. Open this page in Chrome or Edge on a computer.</span>
+      <span slot="not-allowed" class="warn">This page has to be opened over https.</span>
+    </esp-web-install-button>
+  </div>
+
+  <p><small>Your WiFi, location and touch settings stay saved. If no device shows up in the list on Windows, unplug and replug the cable, or try a different USB port. After this one install, the radar updates itself over WiFi.</small></p>
+</main>
+</body>
+</html>
